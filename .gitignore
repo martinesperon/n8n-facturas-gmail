@@ -1,0 +1,10 @@
+.env
+node_modules/
+backups/
+
+# Notas personales (no van al portfolio)
+notas/
+
+# Videos crudos y exportados (pesados)
+video/*
+!video/*.mjs

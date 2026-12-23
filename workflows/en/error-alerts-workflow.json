@@ -1,0 +1,71 @@
+{
+  "name": "Error alerts (Telegram)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 🚨 Error alerts\nRuns whenever a workflow that uses it as its *Error workflow* fails, and sends an alert on Telegram.",
+        "width": 560,
+        "height": 240,
+        "color": 3
+      },
+      "id": "6ec4b85f-6407-475d-a5b4-bc5639c097c5",
+      "name": "Note alertas",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        -300
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "b4354fc5-8db8-43bd-abab-3ae42c303fa1",
+      "name": "When a workflow fails",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "PASTE_YOUR_CHAT_ID_HERE",
+        "text": "=🚨 A workflow failed\n\nWorkflow: {{ $json.workflow.name }}\nFailed step: {{ $json.execution.lastNodeExecuted }}\nError: {{ $json.execution.error.message }}\n\nOpen the execution: {{ $json.execution.url }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "id": "77178d43-2c7e-4ee1-a187-312cdcf6b069",
+      "name": "Send error alert",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        280,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    }
+  ],
+  "connections": {
+    "When a workflow fails": {
+      "main": [
+        [
+          {
+            "node": "Send error alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/New_York"
+  },
+  "pinData": {}
+}
