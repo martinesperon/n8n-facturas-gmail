@@ -4,7 +4,7 @@
 
 Automatización hecha con **n8n**, **Gmail**, **Claude (IA)**, **Google Sheets**, **Google Drive** y **Slack** para estudios, comercios y cualquier negocio que reciba facturas de proveedores.
 
-> **Estado de la demo:** la lectura con IA está integrada en los workflows, pero todavía no se probó con la API real de Claude. En las pruebas, la respuesta de la IA fue simulada; Gmail, Google Sheets, Google Drive y Slack se probaron con cuentas reales. Para usarla hace falta una clave de Anthropic con crédito.
+> **Estado de la demo:** La lectura con IA está integrada en los workflows. En las pruebas, la respuesta de la IA fue simulada.
 
 ---
 
@@ -71,4 +71,4 @@ Los datos que se extraen, la moneda, las columnas y los avisos. También se pued
 
 **Uses AI to read the PDF invoices that arrive by email, adds them to a spreadsheet, archives them in Google Drive and notifies the team on Slack.** Claude extracts the supplier, number, dates, currency and total, and every detail is checked against the text of the PDF: anything that cannot be verified is left empty and marked **Needs review**. Repeated invoices are detected and not added twice. Import the workflows from `workflows/en`.
 
-> **Demo status:** AI reading is built into the workflows but has not been tested with the live Claude API yet. In the tests, the AI response was simulated; Gmail, Google Sheets, Google Drive and Slack were tested with real accounts. Using it requires an Anthropic API key with credit.
+> **Demo status:** AI reading is built into the workflows. In the tests, the AI response was simulated.
