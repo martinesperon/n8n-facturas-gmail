@@ -4,6 +4,10 @@
 
 Automatización hecha con **n8n**, **Gmail**, **Claude (IA)**, **Google Sheets**, **Google Drive** y **Slack** para estudios, comercios y cualquier negocio que reciba facturas de proveedores.
 
+![Demo: del mail a la planilla, Drive y Slack](docs/capturas/demo.gif)
+
+▶️ **[Ver el video de 50 segundos](https://youtu.be/Ej2L9baOl1Q)** · [English version](https://youtu.be/DHAvhAlAD1k)
+
 > **Estado de la demo:** La lectura con IA está integrada en los workflows. En las pruebas, la respuesta de la IA fue simulada.
 
 ---
