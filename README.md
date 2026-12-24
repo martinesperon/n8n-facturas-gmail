@@ -68,11 +68,27 @@ Los datos que se extraen, la moneda, las columnas y los avisos. También se pued
 | `ejemplos/` | Facturas ficticias en PDF |
 | `pruebas/` | Pruebas automáticas de la lógica |
 | `docs/instalacion.md` | Cómo instalarlo paso a paso |
+| `video/` | Scripts que editan el video de la demo y generan la música |
+
+---
+
+## ¿Querés algo así para tu negocio?
+
+Armo automatizaciones a medida: conecto las herramientas que ya usás para que las tareas repetitivas se hagan solas.
+
+- 💼 **Workana:** [workana.com/freelancer/martin-esperon](https://www.workana.com/freelancer/009aa7d8aa1149875d57fd5fcace7550)
+- 🟢 **Fiverr:** [fiverr.com/martinesperon](https://www.fiverr.com/martinesperon)
+- ✨ **Contra:** [contra.com/martin_esperon](https://contra.com/martin_esperon_9c2u0b93)
+- 🇪🇸 **Malt:** [malt.com/profile/martinesperon](https://www.malt.com/profile/martinesperon)
+- 🔗 **LinkedIn:** [linkedin.com/in/martín-esperon](https://www.linkedin.com/in/mart%C3%ADn-esperon-302377259/)
+- ✉️ **Mail:** [martin.esperon133@gmail.com](mailto:martin.esperon133@gmail.com)
 
 ---
 
 ## 🇬🇧 In English
 
-**Uses AI to read the PDF invoices that arrive by email, adds them to a spreadsheet, archives them in Google Drive and notifies the team on Slack.** Claude extracts the supplier, number, dates, currency and total, and every detail is checked against the text of the PDF: anything that cannot be verified is left empty and marked **Needs review**. Repeated invoices are detected and not added twice. Import the workflows from `workflows/en`.
+**Uses AI to read the PDF invoices that arrive by email, adds them to a spreadsheet, archives them in Google Drive and notifies the team on Slack.** Claude extracts the supplier, number, dates, currency and total, and every detail is checked against the text of the PDF: anything that cannot be verified is left empty and marked **Needs review**. Repeated invoices are detected and not added twice. Import the workflows from `workflows/en`. [Watch the 50-second demo](https://youtu.be/DHAvhAlAD1k).
 
 > **Demo status:** AI reading is built into the workflows. In the tests, the AI response was simulated.
+
+**Want something like this for your business?** Reach me on [Fiverr](https://www.fiverr.com/martinesperon), [Contra](https://contra.com/martin_esperon_9c2u0b93) or [Malt](https://www.malt.com/profile/martinesperon).
